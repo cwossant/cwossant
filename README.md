@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-zeta-ten-0cvjbt50ld.vercel.app/"><img src="assets/portfolio.png" width="126" alt="Portfolio" /></a>
+  <a href="https://cwossant.vercel.app/"><img src="assets/portfolio.png" width="126" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/markdwaynedelacruz/"><img src="assets/linkedin.png" width="126" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/dwynpangatlonato/"><img src="assets/instagram.png" width="126" alt="Instagram" /></a>
 </p>
