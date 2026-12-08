@@ -1,9 +1,16 @@
-<h1>hey, i'm dwayne <img src="assets/cwossant.gif" width="40" height="30" alt=""></h1>
+<p align="center">
+  <img src="assets/profile-header.png" width="1120" alt="Mark Dwayne (@cwossant) · Full-stack development and UI/UX design" />
+</p>
 
-I build web and mobile apps and like working on the little details in the UI.
+<p align="center">
+  <a href="https://portfolio-zeta-ten-0cvjbt50ld.vercel.app/"><img src="assets/portfolio.png" width="126" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/markdwaynedelacruz/"><img src="assets/linkedin.png" width="126" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/dwynpangatlonato/"><img src="assets/instagram.png" width="126" alt="Instagram" /></a>
+</p>
 
-### a few repos
+## Selected projects <img src="assets/cwossant.gif" width="34" height="26" alt="" />
 
-- [**Eventy**](https://github.com/cwossant/Eventy) · A PHP app for publishing, managing, and joining events.
-- [**Todoink**](https://github.com/cwossant/Todoink-App) · A Flutter app for everyday to-dos.
-- [**Cephra**](https://github.com/cwossant/Cephra) · An EV charging queue system. I worked on the customer-facing mobile web interface.
+- **[Eventy](https://github.com/cwossant/Eventy)** · A PHP and MySQL app for publishing, finding, and joining events. I designed the UI/UX.
+- **[Todoink](https://github.com/cwossant/Todoink-App)** · A Flutter task planner with a calendar, search, and pinned tasks.
+- **[Cephra](https://github.com/cwossant/Cephra)** · An EV charging queue system. I designed and built the customer-facing mobile web interface.
+- **[MediSlot](https://github.com/cwossant/clinicalsystem)** · A clinical scheduling prototype with patient booking and a staff dashboard.
