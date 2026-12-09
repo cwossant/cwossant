@@ -14,3 +14,4 @@
 - **[Todoink](https://github.com/cwossant/Todoink-App)** · A Flutter task planner with a calendar, search, and pinned tasks.
 - **[Cephra](https://github.com/cwossant/Cephra)** · An EV charging queue system. I designed and built the customer-facing mobile web interface.
 - **[MediSlot](https://github.com/cwossant/clinicalsystem)** · A clinical scheduling prototype with patient booking and a staff dashboard.
+- **[Note2Quiz](https://github.com/cwossant/note2quiz)** · Turns PDFs and study notes into practice quizzes with answer explanations. [Try it live](https://n2quiz.vercel.app).
